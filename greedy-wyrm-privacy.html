@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Greedy Wyrm Privacy Policy · Andrei Alexe · Eredhar Studios</title>
+  <meta name="description" content="Privacy policy for Greedy Wyrm, a mobile game by Andrei Alexe.">
+  <link rel="icon" href="assets/images/eredhar-logo-trim.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>document.documentElement.className += ' js';</script>
+  <link rel="stylesheet" href="assets/site.css?v=3">
+  <style>.nav-links [aria-current] { color: var(--fg); }</style>
+</head>
+<body>
+  <header class="nav solid" id="nav">
+    <a class="nav-logo" href="index.html" aria-label="Eredhar Studios, home"><img src="assets/images/eredhar-logo-trim.png" alt="Eredhar Studios"></a>
+    <ul class="nav-links"><li><a href="index.html#work">Films</a></li><li><a href="games.html">Games</a></li><li><a href="novel.html">Novel</a></li><li><a href="index.html#about">About</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+  </header>
+    <main>
+    <section class="page-head" style="border-top:0">
+      <div class="wrap">
+        <p class="eyebrow">Greedy Wyrm</p>
+        <h1>Privacy Policy</h1>
+        <p class="lede">What data the game uses and why. Last updated December 8, 2026.</p>
+      </div>
+    </section>
+    <section class="band">
+      <div class="wrap">
+        <article class="entry text-only rv">
+          <div class="entry-text">
+            <div class="film-rule"><span>01</span><i></i><span>Overview</span></div>
+            <h3>The short version</h3>
+            <p>Greedy Wyrm is a mobile game made by Andrei Alexe, Eredhar Studios. I do not run any servers, I do not ask for your name or email, and I never sell your data.</p>
+            <p>Your game progress and settings are saved on your phone and are deleted when you uninstall the game. The game uses Google services for ads, optional cloud saves and purchases, and those services collect some data as described below.</p>
+          </div>
+        </article>
+        <article class="entry text-only rv">
+          <div class="entry-text">
+            <div class="film-rule"><span>02</span><i></i><span>Google AdMob</span></div>
+            <h3>Advertising</h3>
+            <p>The game shows optional rewarded ads through Google AdMob. To show ads, measure them and prevent fraud, AdMob collects device identifiers (such as your Android advertising ID and app set ID), an approximate location estimated from your IP address, which ads were shown and tapped, and diagnostics about the ads.</p>
+            <p>In the European Economic Area, the UK and Switzerland, the game asks for your consent before ads are personalized, and you can change your choice at any time in the game's settings. You can reset or delete your advertising ID in your phone's settings. Google's use of this data is described in <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+          </div>
+        </article>
+        <article class="entry text-only rv">
+          <div class="entry-text">
+            <div class="film-rule"><span>03</span><i></i><span>Google Play</span></div>
+            <h3>Cloud save and purchases</h3>
+            <p>If you sign in with Google Play Games, your game progress is saved to your Google account so you can continue on another phone. This uses your Play Games player ID and stores the save file with Google. Signing in is optional, and you can delete this data in the Google Play Games app settings.</p>
+            <p>The optional in-app purchase is handled entirely by Google Play. I never see your payment details; the game only learns whether the purchase succeeded.</p>
+            <p>If you allow notifications, the game schedules reminders on your phone. They are created on your device and no data is sent anywhere for them.</p>
+          </div>
+        </article>
+        <article class="entry text-only rv">
+          <div class="entry-text">
+            <div class="film-rule"><span>04</span><i></i><span>Your data</span></div>
+            <h3>Children, sharing and deletion</h3>
+            <p>The game is not directed at children under 13, and I do not knowingly collect data from children under 13.</p>
+            <p>Data is shared only with the Google services above, for the purposes described, and is encrypted in transit. Uninstall the game to delete everything stored on your phone, delete your cloud save in the Google Play Games app settings, or write to me and I will help with any request about your data.</p>
+            <p>If this policy changes, I will update this page and the date above. Questions or requests: <a href="mailto:andrei_alexe@ymail.com">andrei_alexe@ymail.com</a>.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot-grid">
+      <a class="foot-logo" href="index.html" aria-label="Eredhar Studios, home"><img src="assets/images/eredhar-logo-trim.png" alt="Eredhar Studios"></a>
+      <p class="foot-text">Andrei Alexe. Films, gaming experiences and the fantasy novel Wars of Eredhar.</p>
+      <ul class="foot-links">
+        <li><a href="index.html#work">Films</a></li>
+        <li><a href="games.html">Games</a></li>
+        <li><a href="novel.html">Novel</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="wrap foot-base"><span>&copy; <span id="year"></span> Andrei Alexe · Eredhar Studios</span><span>Built in Unreal Engine 5</span></div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    (function () {
+      var rv = document.querySelectorAll('.rv');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: 0, rootMargin: '0px 0px 15% 0px' });
+        rv.forEach(function (el) { io.observe(el); });
+      } else { rv.forEach(function (el) { el.classList.add('in'); }); }
+    })();
+  </script>
+</body>
+</html>
