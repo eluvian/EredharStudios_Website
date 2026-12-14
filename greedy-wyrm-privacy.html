@@ -32,8 +32,8 @@
           <div class="entry-text">
             <div class="film-rule"><span>01</span><i></i><span>Overview</span></div>
             <h3>The short version</h3>
-            <p>Greedy Wyrm is a mobile game made by Andrei Alexe, Eredhar Studios. I do not run any servers, I do not ask for your name or email, and I never sell your data.</p>
-            <p>Your game progress and settings are saved on your phone and are deleted when you uninstall the game. The game uses Google services for ads, game analytics, optional cloud saves and purchases, and those services collect some data as described below.</p>
+            <p>Greedy Wyrm is a mobile game made by Andrei Alexe, Eredhar Studios. I do not ask for your real name or email, and I never sell your data.</p>
+            <p>To play, you sign in with Google Play Games or as a guest. Your game progress and settings are saved on your phone. The online parts of the game (your lair, Power rankings, gifts and guilds) are stored with Google Firebase. The game uses Google services for sign-in, online play, ads, game analytics, cloud saves and purchases, and those services collect some data as described below.</p>
           </div>
         </article>
         <article class="entry text-only rv">
@@ -54,19 +54,28 @@
         </article>
         <article class="entry text-only rv">
           <div class="entry-text">
-            <div class="film-rule"><span>04</span><i></i><span>Google Play</span></div>
-            <h3>Cloud save and purchases</h3>
-            <p>If you sign in with Google Play Games, your game progress is saved to your Google account so you can continue on another phone. This uses your Play Games player ID and stores the save file with Google. Signing in is optional, and you can delete this data in the Google Play Games app settings.</p>
-            <p>The optional in-app purchase is handled entirely by Google Play. I never see your payment details; the game only learns whether the purchase succeeded.</p>
-            <p>If you allow notifications, the game schedules reminders on your phone. They are created on your device and no data is sent anywhere for them.</p>
+            <div class="film-rule"><span>04</span><i></i><span>Google Firebase</span></div>
+            <h3>Sign-in and online play</h3>
+            <p>The game needs an internet connection and an account. When you sign in with Google Play Games or as a guest, Firebase Authentication gives you an account ID; with Play Games it is linked to your Play Games player ID. Firebase App Check uses Google Play Integrity to confirm that requests come from the real game on a real device, which protects the rankings from cheating. Firebase Remote Config tells the game which version is the newest.</p>
+            <p>Other players can see your lair: your dragon's name, its Power score, a picture of your lair (dragon stage, minions, rooms, Roost dragons and decorations) and the crowns it has. If you join a guild, its members see your dragon's name, Power and deposits, and guild names are visible to everyone. Gifts and crowns you give are stored with the lair that gets them. Names are checked for rude words. This data is stored in Google Cloud Firestore in Belgium (Europe) and is kept until you delete your account. Google processes it for me under the <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy terms</a>.</p>
           </div>
         </article>
         <article class="entry text-only rv">
           <div class="entry-text">
-            <div class="film-rule"><span>05</span><i></i><span>Your data</span></div>
+            <div class="film-rule"><span>05</span><i></i><span>Google Play</span></div>
+            <h3>Cloud save and purchases</h3>
+            <p>If you sign in with Google Play Games, your game progress is also saved to your Google account so you can continue on another phone. This uses your Play Games player ID and stores the save file with Google. You can delete this data in the Google Play Games app settings.</p>
+            <p>The optional in-app purchase is handled entirely by Google Play. I never see your payment details; the game only learns whether the purchase succeeded.</p>
+            <p>If you allow notifications, the game schedules reminders on your phone. They are created on your device and no data is sent anywhere for them.</p>
+          </div>
+        </article>
+        <article class="entry text-only rv" id="delete">
+          <div class="entry-text">
+            <div class="film-rule"><span>06</span><i></i><span>Your data</span></div>
             <h3>Children, sharing and deletion</h3>
             <p>The game is not directed at children under 13, and I do not knowingly collect data from children under 13.</p>
-            <p>Data is shared only with the Google services above, for the purposes described, and is encrypted in transit. Uninstall the game to delete everything stored on your phone, delete your cloud save in the Google Play Games app settings, or write to me and I will help with any request about your data.</p>
+            <p>Data is shared only with the Google services above, for the purposes described, and with other players as described in section 04. It is encrypted in transit.</p>
+            <p>To delete your account, open the game's Settings, choose Account, then Delete my account. This deletes your account, your lair, your Power ranking and your guild place right away, and starts your game over on that phone. If you can no longer open the game, email me from the address below with your dragon's name and I will delete your account within 30 days. Uninstall the game to delete what is stored on your phone, and delete your cloud save in the Google Play Games app settings.</p>
             <p>If this policy changes, I will update this page and the date above. Questions or requests: <a href="mailto:andrei_alexe@ymail.com">andrei_alexe@ymail.com</a>.</p>
           </div>
         </article>
